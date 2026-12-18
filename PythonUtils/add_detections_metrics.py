@@ -1,6 +1,8 @@
+import argparse
+
 import fiftyone as fo
 from fiftyone import ViewField as F
-import argparse
+from tqdm import tqdm
 
 
 def parse_args():
@@ -175,7 +177,7 @@ def _compute_add_bbox_metrics(
         bbox_dist_bottom,
         bbox_dist_right,
     ]
-    for n, i, v in zip(bbox_names, bbox_infos, values):
+    for n, i, v in tqdm(zip(bbox_names, bbox_infos, values)):
         full_field_name = f"{detection_field_name}.detections.{n}"
         dataset.add_sample_field(
             full_field_name,
