@@ -272,7 +272,7 @@ Once exported, you can run all your python codes with FiftyOne and access the Fi
 
 ``` python
 import fiftyone as fo
-ds = fo.load_dataset("NameOfYouDatasetHere")
+ds = fo.load_dataset("NameOfYourDatasetHere")
 ```
 
 A convenient way is to save this command with the correct connection details within a `.sh`file. And you can `source` this file.
