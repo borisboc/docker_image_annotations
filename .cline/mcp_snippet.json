@@ -1,0 +1,12 @@
+{
+  "fiftyone-mcp-uvx": {
+    "command": "uvx",
+    "args": [
+      "--from",
+      "fiftyone-mcp-server",
+      "fiftyone-mcp"
+    ],
+    "disabled": false,
+    "autoApprove": []
+  }
+}
